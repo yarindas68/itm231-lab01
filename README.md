@@ -108,7 +108,7 @@
 
 ### 3.1 ผลการเปิดบริการ
 
-![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](images/p3-xampp.png)
+![XAMPP Control Panel ที่ Apache และ MySQL เป็นสีเขียว](img/p3-xampp.png)
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
