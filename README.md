@@ -136,11 +136,13 @@
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
 - **ลิงก์ Repository:** <https://github.com/yarindas68/itm231-lab01>
-- **จำนวน commit:** 9
+- **จำนวน commit:** 12
 
 ผลจาก `git log --oneline`:
 
 ```text
+2359873 แก้หน้า shop และบันทึกปัญหาที่ 5
+fc8c996 ทำข้อ 4 แล้ว
 46c83cf เพิ่มหน้า PHP info
 c989c22 ทำข้อ3.1 ถึง 3.2 แล้ว
 ee994a1 ข้อ 3
@@ -197,7 +199,7 @@ $price = 149;
 ![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
 
 - [x] View page source แล้วไม่พบโค้ด PHP
-- [ ] commit และ push shop.php ขึ้น Repository แล้ว
+- [x] commit และ push shop.php ขึ้น Repository แล้ว
 
 ---
 
